@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 12px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#output {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 8px;
+}
+
+.item {
+  background: #eee;
+  padding: 8px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+.fizz {
+  background: #d7f5d7;
+}
+
+.buzz {
+  background: #d7e9ff;
+}
+
+.fizzbuzz {
+  background: #ffe1b8;
+  font-weight: bold;
+}
